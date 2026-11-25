@@ -1,0 +1,16 @@
+=== Book 1 ===
+Title : Clean Code
+Author : Robert C. Martin
+Price : 3200.0 DA
+---------------------------
+=== Book 2 ===
+Title : Effective Java
+Author : Joshua Bloch
+Price : 4500.0 DA
+---------------------------
+Book 1 price is: 3200.0 DA
+=== Book 1 after price update ===
+Title : Clean Code
+Author : Robert C. Martin
+Price : 2900.0 DA
+---------------------------
