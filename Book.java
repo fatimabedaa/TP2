@@ -5,12 +5,12 @@ public class Book {
 	 private String title;
 	 private String author;
 	 private double price;
-	
+           private int year ;                         
 	 // 2. Getters (public read access)
 	 public String getTitle() { return title; }
 	 public String getAuthor() { return author; }
 	 public double getPrice() { return price; }
-	
+           public int getYear() { return year; }	
 	// 3. Setters (public write access)
 	 public void setTitle(String title) { this.title = title; }
 	 public void setAuthor(String author) { this.author = author; }

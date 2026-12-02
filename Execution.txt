@@ -3,14 +3,29 @@ Title : Clean Code
 Author : Robert C. Martin
 Price : 3200.0 DA
 ---------------------------
+Year : 2007
 === Book 2 ===
 Title : Effective Java
 Author : Joshua Bloch
 Price : 4500.0 DA
 ---------------------------
+Year : 2008
+=== Book 3 ===
+Title : hallo worde
+Author : fatima
+Price : 8800.0 DA
+---------------------------
+Year : 2009
 Book 1 price is: 3200.0 DA
 === Book 1 after price update ===
 Title : Clean Code
 Author : Robert C. Martin
 Price : 2900.0 DA
 ---------------------------
+Year : 2007
+=== Book 2 ===
+Title : Effective Java
+Author : Joshua Bloch
+Price : 3999.0 DA
+---------------------------
+Year : 2008
